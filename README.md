@@ -218,15 +218,3 @@ A página será atualizada automaticamente.
 
 ---
 
-## 📚 Próximos Passos
-
-* Comunicação direta e indireta entre componentes
-* Renderização condicional
-* Listas e keys
-* Hooks fundamentais
-* Server vs Client Components
-
----
-
-> **React não é sobre páginas, é sobre componentes.**
-> Quanto melhor você organiza sua árvore, mais poderosa sua aplicação se torna.
